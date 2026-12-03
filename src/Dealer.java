@@ -4,6 +4,6 @@ public  class Dealer extends Player {
     }
     @Override
     public boolean wantHit(int currentpoints){
-        return currentpoints >= 17;
+        return currentpoints < 17;
     }
 }

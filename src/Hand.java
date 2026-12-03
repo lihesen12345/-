@@ -23,10 +23,16 @@ public class Hand {
     public boolean isBust(){
         return getPoints() > 21;
     }
+    public Card getCard(int index) {
+        return cards.get(index);
+    }
     public String format() {
         StringBuilder s=new StringBuilder();
-        for (Card c : cards) {
-            s.append(c.getValue()+" ");
+        for (int i=0;i<cards.size();i++) {
+            if(i>0){
+                s.append(" ");
+            }
+            s.append(cards.get(i));
 
         }
         return s.toString();

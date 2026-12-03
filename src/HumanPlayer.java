@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class HumanPlayer extends Player {
     private final Scanner sc;
     public HumanPlayer(Scanner sc) {
-        super("你", new HumanStrategy());
+        super("你", new HumanStrategy(sc));
         this.sc = sc;
     }
 
@@ -32,8 +32,8 @@ public class HumanPlayer extends Player {
         }
         private static class HumanStrategy implements PlayerStrategy {
         private final Scanner sc;
-        public HumanStrategy() {
-            this.sc = new Scanner(System.in);
+        public HumanStrategy(Scanner sc) {
+            this.sc = sc;
         }
         @Override
         public boolean wantHit(int currentPoints) {

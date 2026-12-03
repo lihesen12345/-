@@ -42,8 +42,8 @@ public class Game {
         }
         output.line("");
         output.line("--- 新的一局 ---");
-        output.line("你的牌:"+ player.formatHand()+"(" + player.getPoints()+"点）");
-        output.line("庄家明牌：" + dealer.formatHand());
+        output.line("你的牌："+ player.formatHand()+"（" + player.getPoints()+"点）");
+        output.line("庄家明牌：" + dealer.firstCard());
         playerTurn();
         if(!player.isBust()){
            dealerTurn();
@@ -56,7 +56,6 @@ public class Game {
             if(player.getPoints()>=21){
                 break;
             }
-            output.line("你的牌："+ player.formatHand()+"("+player.getPoints()+"点");
             if(!player.wantHit()){
                 break;
             }

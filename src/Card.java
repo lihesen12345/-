@@ -7,6 +7,7 @@ public class Card {
  public Card(String cardName, String suitName) {
      this.cardName = cardName;
      this.suitName = suitName;
+     this.isAce = "A".equals(suitName);
  }
  public String getCardName() {
      return cardName;
