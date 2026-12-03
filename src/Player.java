@@ -26,10 +26,13 @@ public abstract class Player {
     public String getName() {
         return name;
     }
-    public Card firstCard(){
-        return hand.getCard(0);
-    }
-    public boolean wantHit() {
+
+    public  Card firstCard(){
+            return hand.getCard(0);
+        }
+
+
+     public boolean wantHit() {
         return  strategy.wantHit(getPoints());
     }
 
